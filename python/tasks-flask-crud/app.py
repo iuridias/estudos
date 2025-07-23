@@ -14,7 +14,7 @@ def create_task():
     new_task = Task(id=task_id_control,title=data.get("title"), description=data.get("description",""))
     tasks.append(new_task)
     task_id_control += 1
-    return jsonify({"message": "Nova tarefa criada com sucesso."})
+    return jsonify({"message": "Nova tarefa criada com sucesso.", "id": new_task.id})
 
 @app.route("/tasks", methods=['GET'])
 def get_tasks():
@@ -42,6 +42,7 @@ def update_task(id):
     for t in tasks:
         if t.id == id:
             task = t
+            break
     
     if task == None:
         return jsonify({"message": "Não foi possível encontrar a tarefa."}), 404
@@ -59,6 +60,7 @@ def delete_task(id):
     for t in tasks:
         if t.id == id:
             task = t
+            break
     
     if not task:
         return jsonify({"message": "Não foi possível encontrar a tarefa."}), 404
