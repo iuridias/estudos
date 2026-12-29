@@ -61,6 +61,8 @@ Looking for my own projects? See [my profile](https://github.com/iuridias).
 | [aluroni-react](react/aluroni-react) | Restaurant menu with TypeScript |
 | [react-get-a-pet](react/react-get-a-pet) | Get a Pet front end |
 | [event-platform-ignitelab](react/event-platform-ignitelab) | Event platform with TypeScript and GraphQL (Ignite Lab) |
+| [dtmoney-react-ts](react/dtmoney-react-ts) | Personal finance app with TypeScript |
+| [lista-repositorios-typescript-rs](react/lista-repositorios-typescript-rs) | Repository list, converted from JavaScript to TypeScript |
 
 ## Flutter
 
@@ -73,3 +75,11 @@ Looking for my own projects? See [my profile](https://github.com/iuridias).
 | Project | About |
 |---|---|
 | [desafios-cursos](python/desafios-cursos) | Rocketseat challenges: Python basics and a Flask API |
+| [tasks-flask-crud](python/tasks-flask-crud) | Task CRUD API with Flask and tests |
+| [sample-flask-auth](python/sample-flask-auth) | User authentication API with Flask and MySQL |
+
+## C#
+
+| Project | About |
+|---|---|
+| [bytebank-csharp](csharp/bytebank-csharp) | Object-oriented programming exercise |
